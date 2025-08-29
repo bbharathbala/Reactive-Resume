@@ -171,6 +171,10 @@ Reactive Resume would be nothing without the folks who supported me and kept the
 
 _Note: It may take up to 24h for the [contrib.rocks](https://contrib.rocks/image?repo=AmruthPillai/Reactive-Resume) plugin to update because it's refreshed once a day._
 
+## CV Formatting Website
+
+A basic [CV Builder](cv-website/index.html) is included in this repository. Open the HTML file in a browser to enter your details and preview a formatted curriculum vitae.
+
 ## License
 
 Reactive Resume is packaged and distributed using the [MIT License](https://choosealicense.com/licenses/mit/) which allows for commercial use, distribution, modification and private use provided that all copies of the software contain the same license and copyright.

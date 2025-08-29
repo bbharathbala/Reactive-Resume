@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CV Builder</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 40px;
+      }
+      #cv {
+        border: 1px solid #ccc;
+        padding: 20px;
+        margin-top: 20px;
+      }
+      input,
+      textarea {
+        width: 100%;
+        margin-bottom: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>CV Builder</h1>
+    <form id="cv-form">
+      <label>Name</label>
+      <input type="text" id="name" />
+      <label>Title</label>
+      <input type="text" id="title" />
+      <label>Summary</label>
+      <textarea id="summary"></textarea>
+      <button type="submit">Build CV</button>
+    </form>
+    <div id="cv" hidden>
+      <h2 id="cv-name"></h2>
+      <h3 id="cv-title"></h3>
+      <p id="cv-summary"></p>
+    </div>
+    <script>
+      document.getElementById('cv-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        document.getElementById('cv-name').textContent = document.getElementById('name').value;
+        document.getElementById('cv-title').textContent = document.getElementById('title').value;
+        document.getElementById('cv-summary').textContent = document.getElementById('summary').value;
+        document.getElementById('cv').hidden = false;
+      });
+    </script>
+  </body>
+</html>
